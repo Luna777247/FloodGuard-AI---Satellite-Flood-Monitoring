@@ -106,7 +106,7 @@ export const InformationModule: React.FC = () => {
             
             <form onSubmit={handleSubscribe} className="space-y-6 relative z-10">
               <div className="space-y-3">
-                <label className="text-[10px] font-black text-slate-500 uppercase tracking-widest">Tần suất nhận tin</ts>
+                <label className="text-[10px] font-black text-slate-500 uppercase tracking-widest">Tần suất nhận tin</label>
                 <div className="grid grid-cols-3 gap-2">
                   {['hourly', 'daily', 'weekly'].map((freq) => (
                     <button
@@ -126,7 +126,7 @@ export const InformationModule: React.FC = () => {
               </div>
 
               <div className="space-y-3">
-                <label className="text-[10px] font-black text-slate-500 uppercase tracking-widest">Phương thức liên lạc</ts>
+                <label className="text-[10px] font-black text-slate-500 uppercase tracking-widest">Phương thức liên lạc</label>
                 <div className="relative group">
                   <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
                     <Mail className="h-4 w-4 text-slate-500 group-focus-within:text-blue-400 transition-colors" />
